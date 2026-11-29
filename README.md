@@ -124,6 +124,7 @@ Here i will solve leetcode quetions
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rajvansh-rv/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/rajvansh-rv/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rajvansh-rv/leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rajvansh-rv/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rajvansh-rv/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/rajvansh-rv/leetcode/tree/master/0169-majority-element) |
 | [0704-binary-search](https://github.com/rajvansh-rv/leetcode/tree/master/0704-binary-search) |
@@ -186,6 +187,7 @@ Here i will solve leetcode quetions
 | [0042-trapping-rain-water](https://github.com/rajvansh-rv/leetcode/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/rajvansh-rv/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rajvansh-rv/leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rajvansh-rv/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/rajvansh-rv/leetcode/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
 |  |
