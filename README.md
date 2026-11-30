@@ -156,6 +156,7 @@ Here i will solve leetcode quetions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rajvansh-rv/leetcode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/rajvansh-rv/leetcode/tree/master/0022-generate-parentheses) |
 | [0409-longest-palindrome](https://github.com/rajvansh-rv/leetcode/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/rajvansh-rv/leetcode/tree/master/0415-add-strings) |
 | [1108-defanging-an-ip-address](https://github.com/rajvansh-rv/leetcode/tree/master/1108-defanging-an-ip-address) |
@@ -184,6 +185,7 @@ Here i will solve leetcode quetions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/rajvansh-rv/leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rajvansh-rv/leetcode/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/rajvansh-rv/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rajvansh-rv/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -251,6 +253,7 @@ Here i will solve leetcode quetions
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/rajvansh-rv/leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/rajvansh-rv/leetcode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/rajvansh-rv/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/rajvansh-rv/leetcode/tree/master/0046-permutations) |
@@ -328,4 +331,8 @@ Here i will solve leetcode quetions
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rajvansh-rv/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/rajvansh-rv/leetcode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
